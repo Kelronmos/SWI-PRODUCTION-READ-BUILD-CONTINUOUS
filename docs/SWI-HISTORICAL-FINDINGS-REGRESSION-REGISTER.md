@@ -1,4 +1,4 @@
-﻿# SWI Historical Findings and Regression Register
+# SWI Historical Findings and Regression Register
 
 **Register ID:** SWI-HFRR-0.1.0  
 **Status:** INITIALIZED — historical findings recorded; corrections not yet demonstrated  
@@ -205,3 +205,28 @@ Authority travels with admission.
 No automatic resumption.
 
 **Proof Before Power. Evidence Before Conclusion.**
+
+## 9. Evidence integrity and provenance
+
+Every evidence artifact must be linked to:
+
+- Its originating repository.
+- Its full source commit SHA.
+- Its collection timestamp in UTC.
+- Its collection method and tool version.
+- Its SHA-256 digest.
+- Its examiner or responsible process.
+- Its relationship to the finding ID.
+
+Evidence must be immutable after admission into the register.
+
+If an artifact is corrected, regenerated, or replaced:
+
+- Preserve the original artifact.
+- Create a new artifact.
+- Record the relationship between both artifacts.
+- Recalculate and record the new digest.
+
+A hash establishes artifact integrity relative to the recorded digest.
+It does not independently establish authenticity, correctness,
+completeness, or authorization.
