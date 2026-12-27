@@ -1,0 +1,54 @@
+{
+  "bindings": {
+    "microkernel": {
+      "binding_type": "SOURCE_FINGERPRINT_ONLY",
+      "executed": false,
+      "relative_source": "SWI-MICROKERNEL/src/swi_microkernel/contracts.py",
+      "repository": "SWI-MICROKERNEL",
+      "sha256": "17898077c582358beef1d84900353c7473b2c9c0e96cb1f3432f5725b54aa4ba"
+    },
+    "repository_governance": {
+      "binding_type": "SOURCE_FINGERPRINT_ONLY",
+      "executed": false,
+      "relative_source": "SWI-REPOSITORY-GOVERNANCE/src/swi_repository_governance/contracts.py",
+      "repository": "SWI-REPOSITORY-GOVERNANCE",
+      "sha256": "d726eea688b4672185beffeee50d3b889358344527a8dcfb4fcbe450c92182ae"
+    },
+    "s9_maze_lock": {
+      "binding_type": "SOURCE_FINGERPRINT_ONLY",
+      "executed": false,
+      "relative_source": "SWI-S9-MAZE-LOCK/src/swi_s9_maze_lock/contracts.py",
+      "repository": "SWI-S9-MAZE-LOCK",
+      "sha256": "0f445303876d5e1426bd3925178beffb9ceed0749bcfa414757852accf00e027"
+    }
+  },
+  "foundation_admission_entry": {
+    "status": "NOT_ESTABLISHED"
+  },
+  "kernel": {
+    "authority": "NONE",
+    "status": "REFERENCE_IMPLEMENTATION"
+  },
+  "microkernel": {
+    "authority": "NONE",
+    "status": "SOURCE_CONTRACT_FINGERPRINTED"
+  },
+  "package": "SWI-PRODUCTION-READ-BUILD-CONTINUOUS",
+  "package_role": "NON_AUTHORIZING_GOVERNANCE_READ_BUILD",
+  "production_authorized": "NO",
+  "proven": "NOT_ESTABLISHED",
+  "rotary_key_9n": {
+    "rotation_enabled": false,
+    "status": "NOT_SPECIFIED"
+  },
+  "s9": {
+    "not_a_9n_protocol": true,
+    "status": "SEPARATE_COMPONENT"
+  },
+  "sealed": "NO",
+  "source_root": "SWI-FOUNDATION-BUILD-20261227T115043Z/repos",
+  "trusted_source_spine": {
+    "status": "NOT_ESTABLISHED"
+  },
+  "version": "1.1.0"
+}

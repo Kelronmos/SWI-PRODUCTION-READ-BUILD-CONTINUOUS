@@ -1,0 +1,1379 @@
+{
+  "created_utc": "2026-12-27T12:48:55Z",
+  "cycle_id": "20261227T124842Z-f4d187b5af2c",
+  "cycle_number": 3,
+  "interpretation": {
+    "admission": false,
+    "assessment": "READ_ONLY_STATIC_AND_SNAPSHOT",
+    "build_hooks_executed": false,
+    "deployment": false,
+    "production_authorized": "NO",
+    "production_readiness": "NOT_ESTABLISHED",
+    "proven": "NOT_ESTABLISHED",
+    "repairs_applied": false,
+    "sealed": "NO",
+    "target_code_executed": false,
+    "target_modified": false,
+    "target_tests_executed": false
+  },
+  "policy": {
+    "commonsense_can_authorize": false,
+    "mode": "READ_ONLY_INSPECT_AND_SANDBOX_SNAPSHOT",
+    "never_admit": true,
+    "never_apply_repairs": true,
+    "never_authorize_execution": true,
+    "never_delete_historical_evidence": true,
+    "never_deploy": true,
+    "never_execute_build_hooks": true,
+    "never_execute_target_code": true,
+    "never_execute_target_tests": true,
+    "never_modify_target_repositories": true,
+    "production_authorized": "NO",
+    "proven": "NOT_ESTABLISHED",
+    "sealed": "NO"
+  },
+  "repositories": [
+    {
+      "bytes": 11799,
+      "checks": {
+        "json": {
+          "failures": [],
+          "files": 0,
+          "status": "PASS"
+        },
+        "pyproject_toml": {
+          "failures": [],
+          "files": 1,
+          "status": "PASS"
+        },
+        "python_ast": {
+          "failures": [],
+          "files": 3,
+          "status": "PASS"
+        }
+      },
+      "exists": true,
+      "files": 11,
+      "findings": [],
+      "git": {
+        "branch": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "repair/continuity-hygiene-20261227T122238Z"
+        },
+        "head": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "b063ac76c0130174dbe897af618deda081af16e5"
+        },
+        "remote": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "origin\thttps://github.com/Structured-Workflow-Intelligence/SWI-REPOSITORY-GOVERNANCE.git (fetch)\norigin\thttps://github.com/Structured-Workflow-Intelligence/SWI-REPOSITORY-GOVERNANCE.git (push)"
+        },
+        "status": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": ""
+        }
+      },
+      "inventory": [
+        {
+          "bytes": 150,
+          "path": ".gitignore",
+          "sha256": "558252c4b5a428c86bf43466ba90e029122ab813c90521c6c5fe2ebbeb25d7ac"
+        },
+        {
+          "bytes": 1173,
+          "path": "IMPLEMENTATION.md",
+          "sha256": "ad6c3e72fe51c3407619d2f41349b2bede68ae4bf36f2223e3ebc1e662b841fa"
+        },
+        {
+          "bytes": 1201,
+          "path": "README.md",
+          "sha256": "54dbd6536e2b9f157dc1bf9f4f9324513a1247249c90dd29262ac1b366eb7705"
+        },
+        {
+          "bytes": 388,
+          "path": "STATUS.md",
+          "sha256": "bc20dbb3ef0381e1bf7be44721176b1ec7c0cbfe1d018784b88ede65a3b49461"
+        },
+        {
+          "bytes": 1147,
+          "path": "docs/ARCHITECTURE.md",
+          "sha256": "7d38672e4b4dacc428cf68fee8b4a4f49a926be6f4c51df550e6d9676231db74"
+        },
+        {
+          "bytes": 1243,
+          "path": "docs/IMPLEMENTATION-ROADMAP.md",
+          "sha256": "a626b9de3d2894b5a53d149ca65883dfa1c94b69a8ee0340ce4588538ceaac94"
+        },
+        {
+          "bytes": 1102,
+          "path": "docs/SECURITY-BOUNDARIES.md",
+          "sha256": "7b43cf70a2f609817482489096f936dfb454a4b9eedc239f99ab47ef4f0928f5"
+        },
+        {
+          "bytes": 361,
+          "path": "pyproject.toml",
+          "sha256": "f0d38991d60938b4d6ec563de6517da1603923c1646d0c4b85051bbef456efc1"
+        },
+        {
+          "bytes": 480,
+          "path": "src/swi_repository_governance/__init__.py",
+          "sha256": "e0500c26f8c37f696e7951704b1b1ba9479b64959f670868d9fe54e86e542ff4"
+        },
+        {
+          "bytes": 2389,
+          "path": "src/swi_repository_governance/contracts.py",
+          "sha256": "d726eea688b4672185beffeee50d3b889358344527a8dcfb4fcbe450c92182ae"
+        },
+        {
+          "bytes": 2165,
+          "path": "tests/test_contracts.py",
+          "sha256": "c8c6f78181a25fcbb67f4a43bc0b4945efd82ddd5b8917ce7ea68bfed5eb3754"
+        }
+      ],
+      "repository": "SWI-REPOSITORY-GOVERNANCE",
+      "snapshot": {
+        "copied_files": 11,
+        "expected_files": 11,
+        "failures": [],
+        "snapshot_path": "/storage/1291-1611/TERMUX/WORKSPACE/SWI-PRODUCTION-READ-BUILD-CONTINUOUS/evidence/snapshots/20261227T124842Z-f4d187b5af2c/SWI-REPOSITORY-GOVERNANCE",
+        "status": "PASS"
+      },
+      "status": "PASS"
+    },
+    {
+      "bytes": 11605,
+      "checks": {
+        "json": {
+          "failures": [],
+          "files": 0,
+          "status": "PASS"
+        },
+        "pyproject_toml": {
+          "failures": [],
+          "files": 1,
+          "status": "PASS"
+        },
+        "python_ast": {
+          "failures": [],
+          "files": 3,
+          "status": "PASS"
+        }
+      },
+      "exists": true,
+      "files": 11,
+      "findings": [],
+      "git": {
+        "branch": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "repair/continuity-hygiene-20261227T122238Z"
+        },
+        "head": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "f71027b0e40f2a471ab3f08200d7f09dcdb9d362481137020fdded44e735923f"
+        },
+        "remote": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "origin\thttps://github.com/Structured-Workflow-Intelligence/SWI-MICROKERNEL.git (fetch)\norigin\thttps://github.com/Structured-Workflow-Intelligence/SWI-MICROKERNEL.git (push)"
+        },
+        "status": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": ""
+        }
+      },
+      "inventory": [
+        {
+          "bytes": 150,
+          "path": ".gitignore",
+          "sha256": "558252c4b5a428c86bf43466ba90e029122ab813c90521c6c5fe2ebbeb25d7ac"
+        },
+        {
+          "bytes": 1170,
+          "path": "IMPLEMENTATION.md",
+          "sha256": "e83c65ca26c9912195f4f2bb7cb119f7b805e423dce24d48e03d0ec90570bd42"
+        },
+        {
+          "bytes": 1157,
+          "path": "README.md",
+          "sha256": "0ad821faa85f9f831fd86a4879a2a7dabbcdde5c6926a932d9ca3f160d98ab4f"
+        },
+        {
+          "bytes": 378,
+          "path": "STATUS.md",
+          "sha256": "a26777cd5a4a2a6783b08ef9484a07eeb9d5e0f0e82239ef709a1bd95da7132f"
+        },
+        {
+          "bytes": 1103,
+          "path": "docs/ARCHITECTURE.md",
+          "sha256": "8662a6338b78964675b2e0511b6facfe6b58e1e6e94e2808b4bcb62b7695d56a"
+        },
+        {
+          "bytes": 1233,
+          "path": "docs/IMPLEMENTATION-ROADMAP.md",
+          "sha256": "8d5f5d7d1df8fef460f043441f332d063c9df3c4564542808cee25cccfa2be68"
+        },
+        {
+          "bytes": 1066,
+          "path": "docs/SECURITY-BOUNDARIES.md",
+          "sha256": "5f28d07bdcf0bc6eb5fd14542f9ff2a9b48aed60dc190d87b823d5c833d8d913"
+        },
+        {
+          "bytes": 349,
+          "path": "pyproject.toml",
+          "sha256": "0c96bb0eced394f2240701b01d312bc1c67313f2962a17d710cd350c7a3a911d"
+        },
+        {
+          "bytes": 470,
+          "path": "src/swi_microkernel/__init__.py",
+          "sha256": "a75c4bc30fbc40fe9dec4074395fd413aea552528f7e82b3778a8a7050ba7537"
+        },
+        {
+          "bytes": 2384,
+          "path": "src/swi_microkernel/contracts.py",
+          "sha256": "17898077c582358beef1d84900353c7473b2c9c0e96cb1f3432f5725b54aa4ba"
+        },
+        {
+          "bytes": 2145,
+          "path": "tests/test_contracts.py",
+          "sha256": "be304b69e430bbc171a5d09563fbc0e4f283650296087155aa6d024d8d93b409"
+        }
+      ],
+      "repository": "SWI-MICROKERNEL",
+      "snapshot": {
+        "copied_files": 11,
+        "expected_files": 11,
+        "failures": [],
+        "snapshot_path": "/storage/1291-1611/TERMUX/WORKSPACE/SWI-PRODUCTION-READ-BUILD-CONTINUOUS/evidence/snapshots/20261227T124842Z-f4d187b5af2c/SWI-MICROKERNEL",
+        "status": "PASS"
+      },
+      "status": "PASS"
+    },
+    {
+      "bytes": 11597,
+      "checks": {
+        "json": {
+          "failures": [],
+          "files": 0,
+          "status": "PASS"
+        },
+        "pyproject_toml": {
+          "failures": [],
+          "files": 1,
+          "status": "PASS"
+        },
+        "python_ast": {
+          "failures": [],
+          "files": 3,
+          "status": "PASS"
+        }
+      },
+      "exists": true,
+      "files": 11,
+      "findings": [],
+      "git": {
+        "branch": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "repair/continuity-hygiene-20261227T122238Z"
+        },
+        "head": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "c34ff1f20c5d1a61dc97c8c3537c1f185f453cee6ff6aec25b56b230018aa127"
+        },
+        "remote": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "origin\thttps://github.com/Structured-Workflow-Intelligence/SWI-HUMAN-AUTHORITY.git (fetch)\norigin\thttps://github.com/Structured-Workflow-Intelligence/SWI-HUMAN-AUTHORITY.git (push)"
+        },
+        "status": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": ""
+        }
+      },
+      "inventory": [
+        {
+          "bytes": 150,
+          "path": ".gitignore",
+          "sha256": "558252c4b5a428c86bf43466ba90e029122ab813c90521c6c5fe2ebbeb25d7ac"
+        },
+        {
+          "bytes": 1167,
+          "path": "IMPLEMENTATION.md",
+          "sha256": "50f10302a949e8669e341c955859fe660b28e55aaefb2e8f9559974abb0abb00"
+        },
+        {
+          "bytes": 1149,
+          "path": "README.md",
+          "sha256": "d54805e77acf6f3c349407b5147850ac7ca73a9bbd9bfa078e4117042c014eb7"
+        },
+        {
+          "bytes": 382,
+          "path": "STATUS.md",
+          "sha256": "6d9e373c2cdabe898c4f733972b134c635b5f59653d0913d97cb22fb21d0cd2d"
+        },
+        {
+          "bytes": 1095,
+          "path": "docs/ARCHITECTURE.md",
+          "sha256": "36ffd6e0ec89f38eb20639526aecda33070a039719cf12ab33fb85969a6043f6"
+        },
+        {
+          "bytes": 1237,
+          "path": "docs/IMPLEMENTATION-ROADMAP.md",
+          "sha256": "b22241b14bee916d271839a1b58cd0476718168fec9bfbc3ded5c04a22165333"
+        },
+        {
+          "bytes": 1062,
+          "path": "docs/SECURITY-BOUNDARIES.md",
+          "sha256": "1ad2fd93451e6fa923720d3d41a0e50775afecc12227d0906d163539f628db59"
+        },
+        {
+          "bytes": 350,
+          "path": "pyproject.toml",
+          "sha256": "f55db7d6141025b8b36be4409ca5157c65fa53f8da20d3d6e821e8793ccfbb83"
+        },
+        {
+          "bytes": 474,
+          "path": "src/swi_human_authority/__init__.py",
+          "sha256": "a217b7263865a47886ed27b1c175c5d05445435a7cea2c0af6045a31074f7d73"
+        },
+        {
+          "bytes": 2378,
+          "path": "src/swi_human_authority/contracts.py",
+          "sha256": "496b6a9d0d47303e16d47393c04521ef50a8ff417e33a71522e38dbe09720e10"
+        },
+        {
+          "bytes": 2153,
+          "path": "tests/test_contracts.py",
+          "sha256": "50fd95d8b98b8e8d14833e470f79a290517025a0b61ca587e999564456eee4b6"
+        }
+      ],
+      "repository": "SWI-HUMAN-AUTHORITY",
+      "snapshot": {
+        "copied_files": 11,
+        "expected_files": 11,
+        "failures": [],
+        "snapshot_path": "/storage/1291-1611/TERMUX/WORKSPACE/SWI-PRODUCTION-READ-BUILD-CONTINUOUS/evidence/snapshots/20261227T124842Z-f4d187b5af2c/SWI-HUMAN-AUTHORITY",
+        "status": "PASS"
+      },
+      "status": "PASS"
+    },
+    {
+      "bytes": 11585,
+      "checks": {
+        "json": {
+          "failures": [],
+          "files": 0,
+          "status": "PASS"
+        },
+        "pyproject_toml": {
+          "failures": [],
+          "files": 1,
+          "status": "PASS"
+        },
+        "python_ast": {
+          "failures": [],
+          "files": 3,
+          "status": "PASS"
+        }
+      },
+      "exists": true,
+      "files": 11,
+      "findings": [],
+      "git": {
+        "branch": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "repair/continuity-hygiene-20261227T122238Z"
+        },
+        "head": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "c68db81f82fa442c30654cac8d87afed98fe731b7eab0b144caaa44a7f2c5988"
+        },
+        "remote": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "origin\thttps://github.com/Structured-Workflow-Intelligence/SWI-DEVICE-REGISTRY.git (fetch)\norigin\thttps://github.com/Structured-Workflow-Intelligence/SWI-DEVICE-REGISTRY.git (push)"
+        },
+        "status": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": ""
+        }
+      },
+      "inventory": [
+        {
+          "bytes": 150,
+          "path": ".gitignore",
+          "sha256": "558252c4b5a428c86bf43466ba90e029122ab813c90521c6c5fe2ebbeb25d7ac"
+        },
+        {
+          "bytes": 1148,
+          "path": "IMPLEMENTATION.md",
+          "sha256": "3dc2bfff67585dfba569fae232de55fa9f166da22de03eec16063870567f8c99"
+        },
+        {
+          "bytes": 1162,
+          "path": "README.md",
+          "sha256": "0424ad3126830b3312cc38b7e39245f7044d97299e69390d8ef137d9927de96a"
+        },
+        {
+          "bytes": 382,
+          "path": "STATUS.md",
+          "sha256": "725e73c4a4d026c895f8bb2d780bd2eec2e62e63eaf3854f0762d2730d154e50"
+        },
+        {
+          "bytes": 1108,
+          "path": "docs/ARCHITECTURE.md",
+          "sha256": "0f5d803157aed920db141615f01301d862de0920450c332040de56b79adbe457"
+        },
+        {
+          "bytes": 1237,
+          "path": "docs/IMPLEMENTATION-ROADMAP.md",
+          "sha256": "3d1e7d69365d411832901942bbedad69b37a16159a1a5f626de7072a669d93bd"
+        },
+        {
+          "bytes": 1072,
+          "path": "docs/SECURITY-BOUNDARIES.md",
+          "sha256": "f0a84a2008657363b4b53daaaac43bf65be0f271beddb58e0699199ff59afca6"
+        },
+        {
+          "bytes": 345,
+          "path": "pyproject.toml",
+          "sha256": "551dc93fe7941c76f85e27b5fc07a5f8b5b923a1d6e30f740eee1a290019fb6a"
+        },
+        {
+          "bytes": 474,
+          "path": "src/swi_device_registry/__init__.py",
+          "sha256": "246d0d433df8953b3a11041dd87538fd0cfc022cf6a2418284cc11b7e87159b4"
+        },
+        {
+          "bytes": 2354,
+          "path": "src/swi_device_registry/contracts.py",
+          "sha256": "c393b5302f860f6ec7b0b511b74a498b42066f3f5645a4bb39384626e99ae564"
+        },
+        {
+          "bytes": 2153,
+          "path": "tests/test_contracts.py",
+          "sha256": "eccdd8bbf7be11d875b1d001ca939afa8d8126c42944f884b872c37608ab13c7"
+        }
+      ],
+      "repository": "SWI-DEVICE-REGISTRY",
+      "snapshot": {
+        "copied_files": 11,
+        "expected_files": 11,
+        "failures": [],
+        "snapshot_path": "/storage/1291-1611/TERMUX/WORKSPACE/SWI-PRODUCTION-READ-BUILD-CONTINUOUS/evidence/snapshots/20261227T124842Z-f4d187b5af2c/SWI-DEVICE-REGISTRY",
+        "status": "PASS"
+      },
+      "status": "PASS"
+    },
+    {
+      "bytes": 11564,
+      "checks": {
+        "json": {
+          "failures": [],
+          "files": 0,
+          "status": "PASS"
+        },
+        "pyproject_toml": {
+          "failures": [],
+          "files": 1,
+          "status": "PASS"
+        },
+        "python_ast": {
+          "failures": [],
+          "files": 3,
+          "status": "PASS"
+        }
+      },
+      "exists": true,
+      "files": 11,
+      "findings": [],
+      "git": {
+        "branch": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "repair/continuity-hygiene-20261227T122238Z"
+        },
+        "head": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "83f91c522fbf2167740d71865cde3efaf1ca3c9f3e8a1cc7519800547f89229a"
+        },
+        "remote": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "origin\thttps://github.com/Structured-Workflow-Intelligence/SWI-HANDSHAKE-SCOREBOARD.git (fetch)\norigin\thttps://github.com/Structured-Workflow-Intelligence/SWI-HANDSHAKE-SCOREBOARD.git (push)"
+        },
+        "status": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": ""
+        }
+      },
+      "inventory": [
+        {
+          "bytes": 150,
+          "path": ".gitignore",
+          "sha256": "558252c4b5a428c86bf43466ba90e029122ab813c90521c6c5fe2ebbeb25d7ac"
+        },
+        {
+          "bytes": 1160,
+          "path": "IMPLEMENTATION.md",
+          "sha256": "b911d8e19055121c378889aa56f09cd6dd6f9b03b944763478e303cf7f461381"
+        },
+        {
+          "bytes": 1126,
+          "path": "README.md",
+          "sha256": "1da265a3521d15a92bffcf82013ac59a5eb355b8e15f3bb9bc5458558f178607"
+        },
+        {
+          "bytes": 387,
+          "path": "STATUS.md",
+          "sha256": "4d05d211047793c9b43623669af4a7912c16ebf29054fa20b4dad1d71d3cb1db"
+        },
+        {
+          "bytes": 1072,
+          "path": "docs/ARCHITECTURE.md",
+          "sha256": "2af59d67eda9668fe440b82f383b7e1d4e47724d2193e0e4c5f6e0e299deb1d9"
+        },
+        {
+          "bytes": 1242,
+          "path": "docs/IMPLEMENTATION-ROADMAP.md",
+          "sha256": "ccceffcb7ed00d3f0ccbf9a5818b8f2ef5f0746b7068f1cc6b59d53671701327"
+        },
+        {
+          "bytes": 1065,
+          "path": "docs/SECURITY-BOUNDARIES.md",
+          "sha256": "c8e710ae3156dacdd76e3c870ccce284a1dda2d9a5f8dacf4d724dff3cb8b7eb"
+        },
+        {
+          "bytes": 352,
+          "path": "pyproject.toml",
+          "sha256": "2afa82d5d2e49c4fc3b7b0f0f0b3a947b504eaa8a03ae653989f31a7f2dc1c16"
+        },
+        {
+          "bytes": 479,
+          "path": "src/swi_handshake_scoreboard/__init__.py",
+          "sha256": "acee106ff0b7f04c44ddc022aad230e9c231850d9434abd62354274c447deff0"
+        },
+        {
+          "bytes": 2368,
+          "path": "src/swi_handshake_scoreboard/contracts.py",
+          "sha256": "d8b7c44fbab1bb65b525e3d62624ca749ec57d0d3eb8eb5b8bef628752b2d4f8"
+        },
+        {
+          "bytes": 2163,
+          "path": "tests/test_contracts.py",
+          "sha256": "115b0421055bc77e7d679296f8a3ec62d971df55b4a4613e86b43450fbd82aa5"
+        }
+      ],
+      "repository": "SWI-HANDSHAKE-SCOREBOARD",
+      "snapshot": {
+        "copied_files": 11,
+        "expected_files": 11,
+        "failures": [],
+        "snapshot_path": "/storage/1291-1611/TERMUX/WORKSPACE/SWI-PRODUCTION-READ-BUILD-CONTINUOUS/evidence/snapshots/20261227T124842Z-f4d187b5af2c/SWI-HANDSHAKE-SCOREBOARD",
+        "status": "PASS"
+      },
+      "status": "PASS"
+    },
+    {
+      "bytes": 11531,
+      "checks": {
+        "json": {
+          "failures": [],
+          "files": 0,
+          "status": "PASS"
+        },
+        "pyproject_toml": {
+          "failures": [],
+          "files": 1,
+          "status": "PASS"
+        },
+        "python_ast": {
+          "failures": [],
+          "files": 3,
+          "status": "PASS"
+        }
+      },
+      "exists": true,
+      "files": 11,
+      "findings": [],
+      "git": {
+        "branch": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "repair/continuity-hygiene-20261227T122238Z"
+        },
+        "head": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "71101a20e3b1caf655eae8bf9c6492fcb877a02a"
+        },
+        "remote": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "origin\thttps://github.com/Structured-Workflow-Intelligence/SWI-S9-MAZE-LOCK.git (fetch)\norigin\thttps://github.com/Structured-Workflow-Intelligence/SWI-S9-MAZE-LOCK.git (push)"
+        },
+        "status": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": ""
+        }
+      },
+      "inventory": [
+        {
+          "bytes": 150,
+          "path": ".gitignore",
+          "sha256": "558252c4b5a428c86bf43466ba90e029122ab813c90521c6c5fe2ebbeb25d7ac"
+        },
+        {
+          "bytes": 1154,
+          "path": "IMPLEMENTATION.md",
+          "sha256": "59e493a0f638e3051a94414ee56e64fa13dde4558bb1d6ed2b2e444210137852"
+        },
+        {
+          "bytes": 1132,
+          "path": "README.md",
+          "sha256": "bfc9b11df197a04d62f828c2295db89e08e51ecbb8d65502b50b8904f2402a4a"
+        },
+        {
+          "bytes": 379,
+          "path": "STATUS.md",
+          "sha256": "d6b986ae0b02d265b8a1689adcdc0ee3ca3433730dacccb87d2766cd68fe5487"
+        },
+        {
+          "bytes": 1078,
+          "path": "docs/ARCHITECTURE.md",
+          "sha256": "a310d88dea7bfe65f24f4933b8eab94f5a37a63494307fcb3e6e5f3554a51e18"
+        },
+        {
+          "bytes": 1234,
+          "path": "docs/IMPLEMENTATION-ROADMAP.md",
+          "sha256": "a71615037947a03903d815404fbf8f6f7cd5dbdadc857a6155f4fea18f8c4dc5"
+        },
+        {
+          "bytes": 1080,
+          "path": "docs/SECURITY-BOUNDARIES.md",
+          "sha256": "6b06e47825160bc35af26da09e6676808990f54c22c08b0ad889daa02158f9a2"
+        },
+        {
+          "bytes": 344,
+          "path": "pyproject.toml",
+          "sha256": "e49bf50776e86b8d5f9c8263c066effc6d0a9b4157404f52c5fcd83ec9986d71"
+        },
+        {
+          "bytes": 471,
+          "path": "src/swi_s9_maze_lock/__init__.py",
+          "sha256": "bc8b1efe5524929de1c35835fc7cb81a4b5679ec53b9046b6fd56d2d642bdacd"
+        },
+        {
+          "bytes": 2362,
+          "path": "src/swi_s9_maze_lock/contracts.py",
+          "sha256": "0f445303876d5e1426bd3925178beffb9ceed0749bcfa414757852accf00e027"
+        },
+        {
+          "bytes": 2147,
+          "path": "tests/test_contracts.py",
+          "sha256": "c2b048093fa6052b2aef7dd6ca595d8bf163ab7e6cd2d065547ddcacbbb08927"
+        }
+      ],
+      "repository": "SWI-S9-MAZE-LOCK",
+      "snapshot": {
+        "copied_files": 11,
+        "expected_files": 11,
+        "failures": [],
+        "snapshot_path": "/storage/1291-1611/TERMUX/WORKSPACE/SWI-PRODUCTION-READ-BUILD-CONTINUOUS/evidence/snapshots/20261227T124842Z-f4d187b5af2c/SWI-S9-MAZE-LOCK",
+        "status": "PASS"
+      },
+      "status": "PASS"
+    },
+    {
+      "bytes": 11664,
+      "checks": {
+        "json": {
+          "failures": [],
+          "files": 0,
+          "status": "PASS"
+        },
+        "pyproject_toml": {
+          "failures": [],
+          "files": 1,
+          "status": "PASS"
+        },
+        "python_ast": {
+          "failures": [],
+          "files": 3,
+          "status": "PASS"
+        }
+      },
+      "exists": true,
+      "files": 11,
+      "findings": [],
+      "git": {
+        "branch": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "repair/continuity-hygiene-20261227T122238Z"
+        },
+        "head": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "c3327edc6fdfe859538e4b6c5ba85caed7ebf231a05576a52ad98822fbb14c00"
+        },
+        "remote": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "origin\thttps://github.com/Structured-Workflow-Intelligence/SWI-ENCRYPTION.git (fetch)\norigin\thttps://github.com/Structured-Workflow-Intelligence/SWI-ENCRYPTION.git (push)"
+        },
+        "status": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": ""
+        }
+      },
+      "inventory": [
+        {
+          "bytes": 150,
+          "path": ".gitignore",
+          "sha256": "558252c4b5a428c86bf43466ba90e029122ab813c90521c6c5fe2ebbeb25d7ac"
+        },
+        {
+          "bytes": 1174,
+          "path": "IMPLEMENTATION.md",
+          "sha256": "cb130ca244938dc5301ceb2199597607fe99df24de2b9a8effc36ea3604b7ef7"
+        },
+        {
+          "bytes": 1177,
+          "path": "README.md",
+          "sha256": "1487ff528edf0b58cc6de5df9f98a14b4252b94d60c7e65e2f205f0b04403d61"
+        },
+        {
+          "bytes": 377,
+          "path": "STATUS.md",
+          "sha256": "62448a08a77bc43e7edbc75570b66db47acc095f67480847b579e176a613378e"
+        },
+        {
+          "bytes": 1123,
+          "path": "docs/ARCHITECTURE.md",
+          "sha256": "afd09d9084b30b68443993cdb74bfe4c260f5794398d1f79f127b518045f79dd"
+        },
+        {
+          "bytes": 1232,
+          "path": "docs/IMPLEMENTATION-ROADMAP.md",
+          "sha256": "b3b0613e753cb28a4d18b3241bdcf27d5af2f333ecc6cd0929686d75b55d67d5"
+        },
+        {
+          "bytes": 1085,
+          "path": "docs/SECURITY-BOUNDARIES.md",
+          "sha256": "5b48631ad80d9cee40c1edc03f4b43f00da2cf5a46c4766a1ce2d13d8b4ff429"
+        },
+        {
+          "bytes": 347,
+          "path": "pyproject.toml",
+          "sha256": "6b325ec3dd456024713e70254edd71811dea4b7e2f177287b526e12e9ae55319"
+        },
+        {
+          "bytes": 469,
+          "path": "src/swi_encryption/__init__.py",
+          "sha256": "539c074e3253d7678b799192debff0b79dac2c64567e2ef473964a9feee67d1d"
+        },
+        {
+          "bytes": 2387,
+          "path": "src/swi_encryption/contracts.py",
+          "sha256": "3e87a0dbef7861e46f3be46537c5ad14f0ae29b1d844f85775225f6704a97f11"
+        },
+        {
+          "bytes": 2143,
+          "path": "tests/test_contracts.py",
+          "sha256": "73c9f495aa45d96ea8d71d31614da668d25b8455fcffa8fb0b63ee3934bdda11"
+        }
+      ],
+      "repository": "SWI-ENCRYPTION",
+      "snapshot": {
+        "copied_files": 11,
+        "expected_files": 11,
+        "failures": [],
+        "snapshot_path": "/storage/1291-1611/TERMUX/WORKSPACE/SWI-PRODUCTION-READ-BUILD-CONTINUOUS/evidence/snapshots/20261227T124842Z-f4d187b5af2c/SWI-ENCRYPTION",
+        "status": "PASS"
+      },
+      "status": "PASS"
+    },
+    {
+      "bytes": 11569,
+      "checks": {
+        "json": {
+          "failures": [],
+          "files": 0,
+          "status": "PASS"
+        },
+        "pyproject_toml": {
+          "failures": [],
+          "files": 1,
+          "status": "PASS"
+        },
+        "python_ast": {
+          "failures": [],
+          "files": 3,
+          "status": "PASS"
+        }
+      },
+      "exists": true,
+      "files": 11,
+      "findings": [],
+      "git": {
+        "branch": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "repair/continuity-hygiene-20261227T122238Z"
+        },
+        "head": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "0d94659ccf9e0cb5242ecd0ca0565964e0a81b65"
+        },
+        "remote": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "origin\thttps://github.com/Structured-Workflow-Intelligence/SWI-CA-REGISTRY.git (fetch)\norigin\thttps://github.com/Structured-Workflow-Intelligence/SWI-CA-REGISTRY.git (push)"
+        },
+        "status": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": ""
+        }
+      },
+      "inventory": [
+        {
+          "bytes": 150,
+          "path": ".gitignore",
+          "sha256": "558252c4b5a428c86bf43466ba90e029122ab813c90521c6c5fe2ebbeb25d7ac"
+        },
+        {
+          "bytes": 1172,
+          "path": "IMPLEMENTATION.md",
+          "sha256": "386eeef2d568c40c64bec29030033e2e7319a0be177a49efdd673f71a741fab6"
+        },
+        {
+          "bytes": 1140,
+          "path": "README.md",
+          "sha256": "02e8a4b51c2a98ed2e66e6b6e0c87d9aed73606a51eb107c2aa82f5cce5ab43c"
+        },
+        {
+          "bytes": 378,
+          "path": "STATUS.md",
+          "sha256": "482c861e02ca2a0bf69c91a99a07d16b41ce5adc97ca6a295cf43b5d61f1a713"
+        },
+        {
+          "bytes": 1086,
+          "path": "docs/ARCHITECTURE.md",
+          "sha256": "c2429da5cc5fb177e3622ea6560d4905ccb8371482caa79ab78fa89d99a99667"
+        },
+        {
+          "bytes": 1233,
+          "path": "docs/IMPLEMENTATION-ROADMAP.md",
+          "sha256": "8194e60ea5df074bf944dfd38460a6498c2470159e9719396c9067945caec654"
+        },
+        {
+          "bytes": 1054,
+          "path": "docs/SECURITY-BOUNDARIES.md",
+          "sha256": "f59bd760c72399299946af77abfd1ad3c5816f6c054aa418c29d2aca4f0e1257"
+        },
+        {
+          "bytes": 352,
+          "path": "pyproject.toml",
+          "sha256": "e5749e67a4d5aac5f4ac0592727c871d8ad4427c38b6ca05104eea42fe39072b"
+        },
+        {
+          "bytes": 470,
+          "path": "src/swi_ca_registry/__init__.py",
+          "sha256": "2b996b2297e623c0cfcc8c87e064be1548525777146e31371afeabdd7f81ea6c"
+        },
+        {
+          "bytes": 2389,
+          "path": "src/swi_ca_registry/contracts.py",
+          "sha256": "04cbe8854dd6277377c68f363bcb1d1af83c0d1f451e9062247338c0a3452f01"
+        },
+        {
+          "bytes": 2145,
+          "path": "tests/test_contracts.py",
+          "sha256": "45ce8a97200e2cccb7828a04812dd4e093ce9fd964beb07e2b626ca9dad2c3ed"
+        }
+      ],
+      "repository": "SWI-CA-REGISTRY",
+      "snapshot": {
+        "copied_files": 11,
+        "expected_files": 11,
+        "failures": [],
+        "snapshot_path": "/storage/1291-1611/TERMUX/WORKSPACE/SWI-PRODUCTION-READ-BUILD-CONTINUOUS/evidence/snapshots/20261227T124842Z-f4d187b5af2c/SWI-CA-REGISTRY",
+        "status": "PASS"
+      },
+      "status": "PASS"
+    },
+    {
+      "bytes": 11410,
+      "checks": {
+        "json": {
+          "failures": [],
+          "files": 0,
+          "status": "PASS"
+        },
+        "pyproject_toml": {
+          "failures": [],
+          "files": 1,
+          "status": "PASS"
+        },
+        "python_ast": {
+          "failures": [],
+          "files": 3,
+          "status": "PASS"
+        }
+      },
+      "exists": true,
+      "files": 11,
+      "findings": [],
+      "git": {
+        "branch": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "repair/continuity-hygiene-20261227T122238Z"
+        },
+        "head": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "89dfcaf271eebae1e1b23eec84fd4916f1ab97446cf9fb7d0916d7d1d1fc9294"
+        },
+        "remote": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "origin\thttps://github.com/Structured-Workflow-Intelligence/SWI-VPN.git (fetch)\norigin\thttps://github.com/Structured-Workflow-Intelligence/SWI-VPN.git (push)"
+        },
+        "status": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": ""
+        }
+      },
+      "inventory": [
+        {
+          "bytes": 150,
+          "path": ".gitignore",
+          "sha256": "558252c4b5a428c86bf43466ba90e029122ab813c90521c6c5fe2ebbeb25d7ac"
+        },
+        {
+          "bytes": 1150,
+          "path": "IMPLEMENTATION.md",
+          "sha256": "aed2135cb9405d10ac0acce863a16fbd8e798d23b0c9e1a0cd3b64b5bb614dd7"
+        },
+        {
+          "bytes": 1117,
+          "path": "README.md",
+          "sha256": "4ddd35fb2c6b113888f41738a3193eeaadd1b7a8bda38973a4076e688ba948d1"
+        },
+        {
+          "bytes": 370,
+          "path": "STATUS.md",
+          "sha256": "f82037151d2f5cda5470702ac9b72214b3d9f1475098044f1a8be9c542a79bdb"
+        },
+        {
+          "bytes": 1063,
+          "path": "docs/ARCHITECTURE.md",
+          "sha256": "e01a9d982bc403bb3740159616a41814003533cc190050239de1cb090b963d0a"
+        },
+        {
+          "bytes": 1225,
+          "path": "docs/IMPLEMENTATION-ROADMAP.md",
+          "sha256": "a576b36f7e5cc6f2db94da1218ea6f74baf7e5349513d97102fb95a7206fa15a"
+        },
+        {
+          "bytes": 1037,
+          "path": "docs/SECURITY-BOUNDARIES.md",
+          "sha256": "720b31340e36acc2cfa42252b28046933d1ac430fa9eea1bc034167494e22eab"
+        },
+        {
+          "bytes": 342,
+          "path": "pyproject.toml",
+          "sha256": "1adfb5721366de40e571ad320df69b9d7abc96175df8d643ce920d043fd45b85"
+        },
+        {
+          "bytes": 462,
+          "path": "src/swi_vpn/__init__.py",
+          "sha256": "80c9475f4aff7ea9be09737605b1533bbe7db5d69d6d996f0f42183e8e93c3fe"
+        },
+        {
+          "bytes": 2365,
+          "path": "src/swi_vpn/contracts.py",
+          "sha256": "8f82763b6eebd414e5e3f4d36d4411b29ef2ae118819fa48f428743497a8eeef"
+        },
+        {
+          "bytes": 2129,
+          "path": "tests/test_contracts.py",
+          "sha256": "dcc80b3e4434da513a65badce6381b8339e589143e06a52c9d3b07f50e79731a"
+        }
+      ],
+      "repository": "SWI-VPN",
+      "snapshot": {
+        "copied_files": 11,
+        "expected_files": 11,
+        "failures": [],
+        "snapshot_path": "/storage/1291-1611/TERMUX/WORKSPACE/SWI-PRODUCTION-READ-BUILD-CONTINUOUS/evidence/snapshots/20261227T124842Z-f4d187b5af2c/SWI-VPN",
+        "status": "PASS"
+      },
+      "status": "PASS"
+    },
+    {
+      "bytes": 11410,
+      "checks": {
+        "json": {
+          "failures": [],
+          "files": 0,
+          "status": "PASS"
+        },
+        "pyproject_toml": {
+          "failures": [],
+          "files": 1,
+          "status": "PASS"
+        },
+        "python_ast": {
+          "failures": [],
+          "files": 3,
+          "status": "PASS"
+        }
+      },
+      "exists": true,
+      "files": 11,
+      "findings": [],
+      "git": {
+        "branch": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "repair/continuity-hygiene-20261227T122238Z"
+        },
+        "head": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "f7ad848558c2b904fcdf71f31446ee2624f3c5d379fc17cdc005aa7318a9d801"
+        },
+        "remote": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "origin\thttps://github.com/Structured-Workflow-Intelligence/SWI-FIREFLY.git (fetch)\norigin\thttps://github.com/Structured-Workflow-Intelligence/SWI-FIREFLY.git (push)"
+        },
+        "status": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": ""
+        }
+      },
+      "inventory": [
+        {
+          "bytes": 150,
+          "path": ".gitignore",
+          "sha256": "558252c4b5a428c86bf43466ba90e029122ab813c90521c6c5fe2ebbeb25d7ac"
+        },
+        {
+          "bytes": 1148,
+          "path": "IMPLEMENTATION.md",
+          "sha256": "f966c11e1b921b505636ca8ed0928f93b50104df260743561e036faa79346979"
+        },
+        {
+          "bytes": 1108,
+          "path": "README.md",
+          "sha256": "a80206302d3c062fe27c97607b4be25bc7c9c89dcd96bf062991de1f457d7abe"
+        },
+        {
+          "bytes": 374,
+          "path": "STATUS.md",
+          "sha256": "2fe7c4945560d4e816222b88f8ccccad1038d233c4ca200772ae59c647fc17f0"
+        },
+        {
+          "bytes": 1054,
+          "path": "docs/ARCHITECTURE.md",
+          "sha256": "531ed5380d26ac322ffd01428dc331d00170a6a2478a95500212d3d438c05dcb"
+        },
+        {
+          "bytes": 1229,
+          "path": "docs/IMPLEMENTATION-ROADMAP.md",
+          "sha256": "554349a94240afcba76bbc9f2bd285664d5ee281df651fbdc034f2691feb4543"
+        },
+        {
+          "bytes": 1065,
+          "path": "docs/SECURITY-BOUNDARIES.md",
+          "sha256": "57b97422ebef2aa7d56f38fc4984b7ed0406390e37d5ea4beb990bb6ff4adc56"
+        },
+        {
+          "bytes": 331,
+          "path": "pyproject.toml",
+          "sha256": "83d9bf945034f8a1e0c0edfed1bdababd32589a74944a03b507f6b20e5228602"
+        },
+        {
+          "bytes": 466,
+          "path": "src/swi_firefly/__init__.py",
+          "sha256": "6f76109597db80e68bc08d44f4adf84f3531f150c907d5e2b6b8982500a5cc53"
+        },
+        {
+          "bytes": 2348,
+          "path": "src/swi_firefly/contracts.py",
+          "sha256": "9bc943ccb3838887081e10e568f346b4a91ba2e7f6e8e66ef9d16955f0dd9cc4"
+        },
+        {
+          "bytes": 2137,
+          "path": "tests/test_contracts.py",
+          "sha256": "328fa0a10e4cda511fe2076fc46ac2cf9d035305df7a7cf79efe47a48eb6b8fc"
+        }
+      ],
+      "repository": "SWI-FIREFLY",
+      "snapshot": {
+        "copied_files": 11,
+        "expected_files": 11,
+        "failures": [],
+        "snapshot_path": "/storage/1291-1611/TERMUX/WORKSPACE/SWI-PRODUCTION-READ-BUILD-CONTINUOUS/evidence/snapshots/20261227T124842Z-f4d187b5af2c/SWI-FIREFLY",
+        "status": "PASS"
+      },
+      "status": "PASS"
+    },
+    {
+      "bytes": 10524,
+      "checks": {
+        "json": {
+          "failures": [],
+          "files": 0,
+          "status": "PASS"
+        },
+        "pyproject_toml": {
+          "failures": [],
+          "files": 1,
+          "status": "PASS"
+        },
+        "python_ast": {
+          "failures": [],
+          "files": 3,
+          "status": "PASS"
+        }
+      },
+      "exists": true,
+      "files": 11,
+      "findings": [],
+      "git": {
+        "branch": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "repair/continuity-hygiene-20261227T122238Z"
+        },
+        "head": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "e49cb6aebfc92f65457b58788f179c070de066e6"
+        },
+        "remote": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "origin\thttps://github.com/Structured-Workflow-Intelligence/SWI-MESH.git (fetch)\norigin\thttps://github.com/Structured-Workflow-Intelligence/SWI-MESH.git (push)"
+        },
+        "status": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": ""
+        }
+      },
+      "inventory": [
+        {
+          "bytes": 150,
+          "path": ".gitignore",
+          "sha256": "558252c4b5a428c86bf43466ba90e029122ab813c90521c6c5fe2ebbeb25d7ac"
+        },
+        {
+          "bytes": 1149,
+          "path": "IMPLEMENTATION.md",
+          "sha256": "d276d1871ebb9a9094eba065da0eb3125b9dfa86c46fce556d9152cdc305394d"
+        },
+        {
+          "bytes": 154,
+          "path": "README.md",
+          "sha256": "2a1be0f4d2a2f7e41b56032010a1c7e17db58d3dabd4cab26f81400b31a5d503"
+        },
+        {
+          "bytes": 371,
+          "path": "STATUS.md",
+          "sha256": "b3aed3758ecf5e78bf916f3146b6a4eab74529b612a8e05f0d6c4090491a7f88"
+        },
+        {
+          "bytes": 1111,
+          "path": "docs/ARCHITECTURE.md",
+          "sha256": "99865aa7e07ea8444b7b4ddf9e619b33d115df0cf4be36eb8cbb7134b96b68d6"
+        },
+        {
+          "bytes": 1226,
+          "path": "docs/IMPLEMENTATION-ROADMAP.md",
+          "sha256": "6100ba28324b395dd8d8d24bf0d25d42012bd6ad289230ffcd9b5570e40782bd"
+        },
+        {
+          "bytes": 1090,
+          "path": "docs/SECURITY-BOUNDARIES.md",
+          "sha256": "41e6574e14ab4bf9b0827db658df19346480ded851f6fa9bd213357cef6f575f"
+        },
+        {
+          "bytes": 329,
+          "path": "pyproject.toml",
+          "sha256": "f0eba94ee14d2e4dada20ee09af0f4f13dd0f198c0d83a4af579f42445e20352"
+        },
+        {
+          "bytes": 463,
+          "path": "src/swi_mesh/__init__.py",
+          "sha256": "d1e25e6c3ffbb3e130feda923f312dda36ba04fb023083df656fad7b05a7bdc3"
+        },
+        {
+          "bytes": 2350,
+          "path": "src/swi_mesh/contracts.py",
+          "sha256": "b78b6d3f33f26d681088c0c7d0b804c11df05b329c89631ab84e519ecab889e7"
+        },
+        {
+          "bytes": 2131,
+          "path": "tests/test_contracts.py",
+          "sha256": "882900b8796b47028bb7ec9d3456403552b5ff8a53f943bcd41b1d867050660f"
+        }
+      ],
+      "repository": "SWI-MESH",
+      "snapshot": {
+        "copied_files": 11,
+        "expected_files": 11,
+        "failures": [],
+        "snapshot_path": "/storage/1291-1611/TERMUX/WORKSPACE/SWI-PRODUCTION-READ-BUILD-CONTINUOUS/evidence/snapshots/20261227T124842Z-f4d187b5af2c/SWI-MESH",
+        "status": "PASS"
+      },
+      "status": "PASS"
+    },
+    {
+      "bytes": 11681,
+      "checks": {
+        "json": {
+          "failures": [],
+          "files": 0,
+          "status": "PASS"
+        },
+        "pyproject_toml": {
+          "failures": [],
+          "files": 1,
+          "status": "PASS"
+        },
+        "python_ast": {
+          "failures": [],
+          "files": 3,
+          "status": "PASS"
+        }
+      },
+      "exists": true,
+      "files": 11,
+      "findings": [],
+      "git": {
+        "branch": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "repair/continuity-hygiene-20261227T122238Z"
+        },
+        "head": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "c0bb826da4c3477b68962e3b3af9f4935f51c86d"
+        },
+        "remote": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "origin\thttps://github.com/Structured-Workflow-Intelligence/SWI-HARDWARE-CAPTURE.git (fetch)\norigin\thttps://github.com/Structured-Workflow-Intelligence/SWI-HARDWARE-CAPTURE.git (push)"
+        },
+        "status": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": ""
+        }
+      },
+      "inventory": [
+        {
+          "bytes": 150,
+          "path": ".gitignore",
+          "sha256": "558252c4b5a428c86bf43466ba90e029122ab813c90521c6c5fe2ebbeb25d7ac"
+        },
+        {
+          "bytes": 1172,
+          "path": "IMPLEMENTATION.md",
+          "sha256": "8a992587c56873f10bc2ea1011c8db3dbcf5b252284e51676e989c0e1c2469a4"
+        },
+        {
+          "bytes": 1169,
+          "path": "README.md",
+          "sha256": "72115d5e840eaa7f288c6803ab70d7ff8ef0e7f662b627a4903ff3eedd18522e"
+        },
+        {
+          "bytes": 383,
+          "path": "STATUS.md",
+          "sha256": "e46563e1dbbf16159b0b53fa2594c7afdb06a43fc49b8339bfa47d5ca069f553"
+        },
+        {
+          "bytes": 1115,
+          "path": "docs/ARCHITECTURE.md",
+          "sha256": "beef8a717505e5706ee6d5371a2a69b8ab4d8b3b90e0171291c23ba28822dbbf"
+        },
+        {
+          "bytes": 1238,
+          "path": "docs/IMPLEMENTATION-ROADMAP.md",
+          "sha256": "37028f7f53bbe5a965c8240cdafe4a1b107fbeb94b181c6cad3f54867d4043bb"
+        },
+        {
+          "bytes": 1096,
+          "path": "docs/SECURITY-BOUNDARIES.md",
+          "sha256": "79c9a26648521d4c7f5e52a66050874dbf760e3c16d768e2521eb88e6422be86"
+        },
+        {
+          "bytes": 348,
+          "path": "pyproject.toml",
+          "sha256": "b8a1fd759de3a10f59c5ed37ed25808465cce282ca87fcf2201dbd35a75b9f32"
+        },
+        {
+          "bytes": 475,
+          "path": "src/swi_hardware_capture/__init__.py",
+          "sha256": "086f64d570523fb947087ac24a1ba99a67491a515582860111fe0b9a9c6a59b1"
+        },
+        {
+          "bytes": 2380,
+          "path": "src/swi_hardware_capture/contracts.py",
+          "sha256": "aa8686b878967ad4238da370f87270eabc1c7dffdb25763f49927f3369135d07"
+        },
+        {
+          "bytes": 2155,
+          "path": "tests/test_contracts.py",
+          "sha256": "a59c73c2487540a2ca3d7411b30bb475e50a85937048ccea1f58732423f9467a"
+        }
+      ],
+      "repository": "SWI-HARDWARE-CAPTURE",
+      "snapshot": {
+        "copied_files": 11,
+        "expected_files": 11,
+        "failures": [],
+        "snapshot_path": "/storage/1291-1611/TERMUX/WORKSPACE/SWI-PRODUCTION-READ-BUILD-CONTINUOUS/evidence/snapshots/20261227T124842Z-f4d187b5af2c/SWI-HARDWARE-CAPTURE",
+        "status": "PASS"
+      },
+      "status": "PASS"
+    }
+  ],
+  "schema": "SWI-READ-BUILD-REPORT-v1",
+  "summary": {
+    "repositories_expected": 12,
+    "repositories_found": 12,
+    "repositories_missing": [],
+    "snapshot_failures": [],
+    "static_failures": []
+  },
+  "version": "1.0.0",
+  "workspace": "/storage/1291-1611/TERMUX/WORKSPACE/SWI-FOUNDATION-BUILD-20261227T115043Z/repos"
+}

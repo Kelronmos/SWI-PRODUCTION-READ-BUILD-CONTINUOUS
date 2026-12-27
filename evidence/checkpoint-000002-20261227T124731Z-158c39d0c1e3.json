@@ -1,0 +1,13 @@
+{
+  "chain_record_hash": "ff2e46804586933a39bf3990a082dc056e520990ae6a56c1e2b27267ed85a13a",
+  "created_utc": "2026-12-27T12:47:31Z",
+  "cycle_id": "20261227T124731Z-158c39d0c1e3",
+  "cycle_number": 2,
+  "production_authorized": "NO",
+  "proven": "NOT_ESTABLISHED",
+  "report_bytes": 5527,
+  "report_path": "/storage/1291-1611/TERMUX/WORKSPACE/SWI-PRODUCTION-READ-BUILD-CONTINUOUS/evidence/cycle-000002-20261227T124731Z-158c39d0c1e3.json",
+  "report_sha256": "da2fc094d6601879ace59fa52cba7bdda4cb73676ca5ebd409a0da2a6707ca5d",
+  "schema": "SWI-EVIDENCE-CHECKPOINT-v1",
+  "sealed": "NO"
+}
